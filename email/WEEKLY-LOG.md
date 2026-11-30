@@ -524,3 +524,63 @@ ads are paused on purpose and, if not, turn the original campaign back on
 (the cheaper one); give the order-by date for Holidays.
 
 Nothing built as draft this week.
+
+## Nov 30, 2026 (week Nov 23 to 29)
+
+| | This week | Last week |
+|---|---|---|
+| Orders / revenue | 6 / $987.29 | 6 / $816.66 |
+| Of which The Trio | 4 (from Nov 27) | 0 (went live Nov 23) |
+| New subscribers | 3 (all from the pop-up, all Nov 23) | not pulled (Klaviyo signed out) |
+| List WXrq3N / Email subscribers S2hYpZ | 1,556 / 1,503 | 1,564 (Nov 16) |
+| Meta spend | $0 (no delivery since Nov 17) | $39.51 |
+| Unsubscribes / spam complaints | 21 / 2 | not pulled |
+
+Orders (Shopify, ET): Nov 25 #1340 2 Añejo $176.98 (Thanksgiving 3);
+Nov 26 #1341 Blanco $71.74; Nov 27 #1342, #1343, #1344 Trio $183.76,
+$185.08, $184.65; Nov 28 #1345 Trio $185.08. Orders since Oct 1: 28, of
+which 24 shipped.
+
+Campaigns (sent): Thanksgiving 1 (Nov 20) 1,477 recipients, 46.8% open,
+0.8% click, 2 orders $236.25; Thanksgiving 2 (Nov 22) 1,470, 41.4% open,
+0.5% click, 0 orders, unsubscribe 1.10%; Thanksgiving 3 (Nov 24) 1,451,
+40.9% open, 0.1% click, 1 order $176.98, 1 spam complaint; Black Friday
+"The Trio ships free" (Nov 27, built and sent outside this routine) 1,446,
+37.3% open, 0.8% click, 4 orders $738.57, 1 spam complaint. Delivery 99.2%
+to 99.5% on all four; bounce under 1%.
+
+Flows, week: Behind the Bar 445 recipients, 30.3% open, 0.45% click, 4
+unsubscribes (recipe 02 WRENUK 1.04%); Welcome 4 55, 42.6% open, 0
+clicks, bounce 1.8%; Welcome 37; Abandoned checkout 4; Post-purchase 8;
+Cross-sell 2. Flow conversions: 0. Browse abandonment: 0 sends.
+
+Tracking: Active on Site 37 events from 26 people; Viewed Product 0 on
+both metrics (fifth week). Segment VeuGeB "Opened since Oct 1" shows 0
+because Klaviyo marked it inactive (is_active false), not because nobody
+opened. Unengaged 90 / 180: 0 / 0, both active (list is two months old).
+Sending domain active.
+
+Signups: zero on Nov 24 to 29. Tested every signup path on Nov 30 with
+the request intercepted (pop-up, homepage, recipes, cocktails): all four
+reach Klaviyo's subscription endpoint with the right signup_source, no
+errors. The drop follows the Meta campaigns stopping after Nov 17; the ads
+brought most signups.
+
+Meta (Windsor): no rows after Nov 17 for either campaign. Since Oct 24:
+$963.50, 1,098 leads, $0.88 per lead. Fallback script has no account id
+configured.
+
+**Problems flagged:** signups at zero for 6 days (site verified working;
+cause is the ads); Thanksgiving 2 unsubscribe 1.10% and Behind the Bar 02
+1.04%, both over 1%; Viewed Product zero; Holidays campaign (Dec 10) still
+Draft and unscheduled, 10 days out.
+
+**Recommendations put to Adam:** turn the original Meta campaign back on
+now that the Trio converts; confirm the Dec 15 order-by date and approve
+scheduling Holidays for Dec 10 (and cut its "see you in the new year"
+line); pick a public review destination before a review-request email is
+built (24 shipped orders passes the 20-order mark); reactivate segment
+VeuGeB in Klaviyo if it is still wanted; Klaviyo app embed for product
+views (still open).
+
+Nothing built as draft this week (review request waits on a destination).
