@@ -637,3 +637,9 @@ template renamed "Holidays: Order by December 15 (Dec 10)"; audience now
 Email List minus VDMmfw (WordPress non-openers), matching every campaign
 since October. Subject "Order by December 15 for the holidays." Order-by
 date Tue Dec 15.
+
+Dec 7, later still: Adam didn't like "After that we can't promise the
+25th." Unscheduled, then replaced it in both places with his pick: inbox
+preview "A bottle for everyone on your list." and the line under the
+headline "Gifts for the people who host you." Rescheduled for the same
+time (Thu Dec 10, 4 pm ET, static); status verified "scheduled".
