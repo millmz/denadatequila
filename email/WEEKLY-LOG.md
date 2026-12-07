@@ -628,3 +628,12 @@ scheduling Holidays for Dec 10 (cut the "new year" line); follow up the
 original Meta campaign back on; choose a review destination.
 
 Nothing built as draft this week.
+
+Dec 7, later: Adam approved the Holidays email. Scheduled (status
+"scheduled") for Thu Dec 10, 4 pm ET (21:00 UTC), static send. Changes
+before scheduling: cut "We'll see you in the new year."; hero swapped
+from toast.jpg (shows the old aluminum bottles) to tyler-trio.jpg (glass);
+template renamed "Holidays: Order by December 15 (Dec 10)"; audience now
+Email List minus VDMmfw (WordPress non-openers), matching every campaign
+since October. Subject "Order by December 15 for the holidays." Order-by
+date Tue Dec 15.
