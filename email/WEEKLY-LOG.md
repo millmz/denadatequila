@@ -584,3 +584,47 @@ VeuGeB in Klaviyo if it is still wanted; Klaviyo app embed for product
 views (still open).
 
 Nothing built as draft this week (review request waits on a destination).
+
+## Dec 7, 2026 (week Nov 30 to Dec 6)
+
+| | This week | Last week |
+|---|---|---|
+| Orders / revenue (Shopify) | 3 / $1,488.81 | 6 / $987.29 |
+| New subscribers | 4 (2 homepage, 2 pop-up) | 3 |
+| List WXrq3N / Email subscribers S2hYpZ | 1,558 / 1,499 | 1,556 / 1,503 |
+| Meta spend | $0 (no delivery since Nov 17) | $0 |
+| Unsubscribes / spam complaints | 7 / 0 | 21 / 2 |
+| Campaigns sent | 0 | 4 |
+
+Orders: Dec 4 #1346, 6 x The Trio, $1,107.91 (largest order to date; a
+gifting-sized order through the site, no UTM); Dec 6 #1347, 2 x Añejo,
+$192.18; Dec 6 #1348, 2 x Añejo, $188.72, credited by Klaviyo to the
+Post-purchase flow (message TTH6zt), the first repeat order traced to a
+flow. Orders since Oct 1: 31, of which 25 shipped.
+
+Flows, week: Behind the Bar 830 recipients, 38.8% open, 0.5% click, 5
+unsubscribes (0.6%); recipe 03 UsdSMD 468, 45.7% open; recipe 02 WRENUK
+357, 29.4% open, unsubscribe now 0.28%. Post-purchase 7, 1 order $188.72.
+Welcome 9, Welcome 4 4, Abandoned checkout 2. Browse abandonment and
+Cross-sell: 0 sends. Bounce under 1% everywhere; no spam complaints.
+
+Tracking: Active on Site 11 events from 10 people; Viewed Product 0 (sixth
+week). Segment VeuGeB still inactive (0). Unengaged 90 / 180: 0 / 0.
+
+Signups by day Nov 30 to Dec 6: 0, 0, 1, 1, 0, 1, 1. Longest zero run 2
+days, under the 4-day line.
+
+Holidays campaign (01M35J57KR82T7H99SQ72G3YMH): still Draft, send time set
+to Dec 10 but not scheduled; 3 days out.
+
+Meta: Windsor returns no rows for Nov 23 to Dec 6; campaigns still off.
+
+**Problems flagged:** Holidays unscheduled with 3 days to go; Viewed
+Product zero; no Meta delivery for three weeks.
+
+**Recommendations put to Adam:** confirm Dec 15 order-by and approve
+scheduling Holidays for Dec 10 (cut the "new year" line); follow up the
+6-Trio buyer personally (likely a gifting or trade lead); turn the
+original Meta campaign back on; choose a review destination.
+
+Nothing built as draft this week.
